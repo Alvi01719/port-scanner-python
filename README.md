@@ -1,2 +1,18 @@
-# port-scanner-python
-Simple Python Port Scanner for Network Analysis
+# Port Scanner
+
+A simple Python-based Port Scanner.
+
+## Features
+
+- TCP Port Scanning
+- Custom Port Range
+- Fast Scanning
+
+## Technologies
+
+- Python
+- Socket Programming
+
+## Author
+
+Saif Khan
